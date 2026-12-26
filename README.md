@@ -105,7 +105,7 @@ security judgment kept human.
 
 ## Work with me
 
-Web design for restaurants and businesses — menus, deals, locations and
-WhatsApp ordering, built fast and clean.
+Need a website for your restaurant or business? See my work and get in
+touch through my site.
 
 [byabdullahkhan.com](https://byabdullahkhan.com)
