@@ -2,7 +2,7 @@
 
 # M Abdullah Khan
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2200&pause=900&color=1F2328&center=true&vCenter=true&width=320&height=40&lines=Websites.;AI+tools.;Security.;Design." alt="Websites. AI tools. Security. Design." />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2200&pause=900&color=3FB950&center=true&vCenter=true&width=320&height=40&lines=Websites.;AI+tools.;Security.;Design." alt="Websites. AI tools. Security. Design." />
 
 **I build websites and AI tools.**
 
